@@ -1,0 +1,6 @@
+{
+  "FullName": "QAConanChat",
+  "Description": "Pipes Conan in-game chat to the QABot ark-agent and injects agent-pushed lines back into the chat window (Conan<->Discord relay).",
+  "Version": "0.1.0",
+  "MinApiVersion": 4
+}

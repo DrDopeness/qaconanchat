@@ -1,0 +1,7 @@
+{
+  "base_url": "http://172.21.0.1:8899",
+  "token": "teststub",
+  "server_id": "conan-el",
+  "poll_wait_s": 25,
+  "timeout_s": 10
+}

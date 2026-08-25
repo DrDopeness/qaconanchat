@@ -1,0 +1,4 @@
+sdk/
+*.o
+*.dll
+test_bin
